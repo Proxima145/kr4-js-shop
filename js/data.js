@@ -1,0 +1,121 @@
+const categoryNames = {
+  "drinks": "Кружки и чашки",
+  "table": "Для стола",
+  "decor": "Вазы и кувшины",
+  "sets": "Наборы"
+};
+
+const products = [
+  {
+    "id": 1,
+    "slug": "oves",
+    "title": "Кружка «Овёс»",
+    "category": "drinks",
+    "price": 1590,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "isAvailable": true,
+    "image": "images/oves.webp",
+    "responsiveImage": "images/oves-280.webp 280w, images/oves-400.webp 400w, images/oves.webp 510w",
+    "alt": "Светлая кружка с крапинками на песочном фоне",
+    "description": "Тёплая песочная глазурь и широкая ручка. 320 мл."
+  },
+  {
+    "id": 2,
+    "slug": "zarya",
+    "title": "Пиала «Заря»",
+    "category": "table",
+    "price": 1790,
+    "discountPercent": 10,
+    "rating": 4.8,
+    "isAvailable": true,
+    "image": "images/zarya.webp",
+    "responsiveImage": "images/zarya-280.webp 280w, images/zarya-400.webp 400w, images/zarya.webp 510w",
+    "alt": "Невысокая терракотовая пиала на розовом фоне",
+    "description": "Глубокая пиала с терракотовой глазурью. 450 мл."
+  },
+  {
+    "id": 3,
+    "slug": "shalfei",
+    "title": "Тарелка «Шалфей»",
+    "category": "table",
+    "price": 1690,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "isAvailable": true,
+    "image": "images/shalfei.webp",
+    "responsiveImage": "images/shalfei-280.webp 280w, images/shalfei-400.webp 400w, images/shalfei.webp 510w",
+    "alt": "Круглая серо-зелёная тарелка с матовым покрытием",
+    "description": "Матовая тарелка с высоким бортиком. 21 см."
+  },
+  {
+    "id": 4,
+    "slug": "mel",
+    "title": "Ваза «Мел»",
+    "category": "decor",
+    "price": 2490,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "isAvailable": true,
+    "image": "images/mel.webp",
+    "responsiveImage": "images/mel-280.webp 280w, images/mel-400.webp 400w, images/mel.webp 510w",
+    "alt": "Узкая молочная ваза на тёплом бежевом фоне",
+    "description": "Молочная ваза для нескольких стеблей. 19 см."
+  },
+  {
+    "id": 5,
+    "slug": "sumerki",
+    "title": "Кувшин «Сумерки»",
+    "category": "decor",
+    "price": 2790,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "isAvailable": false,
+    "image": "images/sumerki.webp",
+    "responsiveImage": "images/sumerki-280.webp 280w, images/sumerki-400.webp 400w, images/sumerki.webp 510w",
+    "alt": "Графитово-синий кувшин на серо-голубом фоне",
+    "description": "Тёмно-синий кувшин с удобным носиком. 680 мл."
+  },
+  {
+    "id": 6,
+    "slug": "para",
+    "title": "Набор «Утро»",
+    "category": "drinks",
+    "price": 2290,
+    "discountPercent": 5,
+    "rating": 4.8,
+    "isAvailable": true,
+    "image": "images/para.webp",
+    "responsiveImage": "images/para-280.webp 280w, images/para-400.webp 400w, images/para.webp 510w",
+    "alt": "Две маленькие чашки, песочная и терракотовая",
+    "description": "Две чашки для эспрессо. По 110 мл."
+  },
+  {
+    "id": 7,
+    "slug": "zavtrak",
+    "title": "Набор «Завтрак»",
+    "category": "sets",
+    "price": 3090,
+    "discountPercent": 0,
+    "rating": 4.9,
+    "isAvailable": true,
+    "image": "images/hero-portrait.webp",
+    "responsiveImage": "",
+    "alt": "Светлая кружка и терракотовая пиала",
+    "description": "Кружка «Овёс» и пиала «Заря» для завтрака."
+  },
+  {
+    "id": 8,
+    "slug": "chai",
+    "title": "Набор «Чай для двоих»",
+    "category": "sets",
+    "price": 3690,
+    "discountPercent": 0,
+    "rating": 4.9,
+    "isAvailable": true,
+    "image": "images/para.webp",
+    "responsiveImage": "images/para-280.webp 280w, images/para-400.webp 400w, images/para.webp 510w",
+    "alt": "Две чашки из чайного набора",
+    "description": "Две чашки из набора «Утро» и тарелка «Шалфей»."
+  }
+];

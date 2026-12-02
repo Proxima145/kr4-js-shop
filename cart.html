@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Выбранные изделия из каталога Слоя.">
+  <title>Корзина — Слой</title>
+  <link rel="icon" href="images/oves.webp" type="image/webp">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="site-header__inner shell">
+      <a class="wordmark" href="index.html" aria-label="Слой, главная">слой<span>.</span></a>
+      <button class="button button--outline site-header__menu" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Меню</button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="care.html">Уход</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="header-cart" href="cart.html" aria-current="page">Корзина <span class="header-cart__badge" data-cart-count>0</span></a>
+      <a class="button button--outline site-header__order" href="order.html">Оставить заявку</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="section shell" aria-labelledby="cart-title" data-cart-page>
+      <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+        <ol><li><a href="index.html">Главная</a></li><li aria-current="page">Корзина</li></ol>
+      </nav>
+      <div class="page-heading"><h1 id="cart-title">Корзина</h1></div>
+      <div class="cart-layout">
+        <div>
+          <ul class="cart-list" id="cart-items" aria-label="Выбранные изделия"></ul>
+          <div class="catalog-empty" id="cart-empty">
+            <p>Корзина пока пуста.</p>
+            <a class="button button--outline" href="catalog.html">К каталогу</a>
+          </div>
+          <p class="cart-notice" id="cart-notice" role="status"></p>
+        </div>
+        <aside class="cart-summary cart-totals" id="cart-checkout" aria-labelledby="cart-summary-title" hidden>
+          <h2 id="cart-summary-title">К оплате</h2>
+          <form id="promo-form">
+            <label for="promo-code">Промокод</label>
+            <input id="promo-code" placeholder="SLOY10" maxlength="24">
+            <button class="button button--outline" type="submit">Применить</button>
+            <p class="promo-message" id="promo-message" role="status"></p>
+          </form>
+          <dl>
+            <div><dt>Стоимость изделий</dt><dd id="cart-subtotal"></dd></div>
+            <div><dt>Скидка по промокоду</dt><dd id="cart-discount"></dd></div>
+            <div><dt>Итого</dt><dd id="cart-total"></dd></div>
+          </dl>
+          <a class="button button--primary" href="order.html?cart=1">Оформить заявку</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" id="contacts">
+    <div class="site-footer__inner shell">
+      <div>
+        <a class="wordmark wordmark--footer" href="index.html" aria-label="Слой, главная">слой<span>.</span></a>
+        <p class="site-footer__note">Учебный каталог керамики</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Ссылки в подвале">
+        <a href="index.html#popular">Популярное</a>
+        <a href="index.html#advantages">О керамике</a>
+        <a href="care.html">Как ухаживать</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

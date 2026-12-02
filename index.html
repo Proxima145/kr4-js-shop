@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Слой — учебный магазин керамики ручной работы. Кружки, пиалы, тарелки, вазы и кувшины небольшими сериями.">
+  <title>Керамика для дома — Слой</title>
+  <link rel="icon" href="images/oves.webp" type="image/webp">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="site-header__inner shell">
+      <a class="wordmark" href="index.html" aria-label="Слой, главная">слой<span>.</span></a>
+      <button class="button button--outline site-header__menu" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Меню</button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link site-nav__link--active" aria-current="page" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="care.html">Уход</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="header-cart" href="cart.html">Корзина <span class="header-cart__badge" data-cart-count>0</span></a>
+      <a class="button button--outline site-header__order" href="order.html">Оставить заявку</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner shell">
+        <div class="hero__copy">
+          <p class="eyebrow">Ручная работа</p>
+          <h1 id="hero-title">Керамика<br>на каждый день</h1>
+          <p class="hero__description">Кружки, пиалы и вазы из каменной массы. Небольшие серии, мягкие формы и оттенки, которые легко сочетать.</p>
+          <div class="actions">
+            <a class="button button--primary" href="catalog.html">Смотреть каталог <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#popular">Популярное <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <picture class="hero__picture">
+          <source media="(max-width: 34.99rem)" srcset="images/hero-portrait.webp">
+          <img class="hero__photo" src="images/hero.webp" alt="Песочная кружка и терракотовая пиала в утреннем свете" width="1440" height="960" fetchpriority="high" srcset="images/hero-480.webp 480w, images/hero-768.webp 768w, images/hero-1080.webp 1080w, images/hero.webp 1440w" sizes="(min-width: 80rem) 620px, (min-width: 58rem) 48vw, 92vw">
+        </picture>
+      </div>
+    </section>
+
+    <section class="section shell" id="popular" aria-labelledby="popular-title">
+      <div class="section__heading">
+        <h2 id="popular-title">Часто выбирают</h2>
+        <a class="text-link" href="catalog.html">Все изделия <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="product-grid">
+          <article class="product-card" data-category="drinks">
+            <div class="product-card__media">
+              <img src="images/oves.webp" srcset="images/oves-280.webp 280w, images/oves-400.webp 400w, images/oves.webp 510w" sizes="(min-width: 68rem) 340px, (min-width: 38rem) 46vw, 92vw" alt="Светлая кружка с крапинками на песочном фоне" width="510" height="510" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__kind">Кружки и чашки</p>
+              <h3 class="product-card__title">Кружка «Овёс»</h3>
+              <p class="product-card__description">Тёплая песочная глазурь и широкая ручка. 320 мл.</p>
+              <div class="product-card__bottom">
+                <span class="product-card__price">1 590 ₽</span>
+                <a class="text-link" href="product.html#oves">Подробнее<span class="visually-hidden"> о товаре Кружка «Овёс»</span> <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="table">
+            <div class="product-card__media">
+              <img src="images/zarya.webp" srcset="images/zarya-280.webp 280w, images/zarya-400.webp 400w, images/zarya.webp 510w" sizes="(min-width: 68rem) 340px, (min-width: 38rem) 46vw, 92vw" alt="Невысокая терракотовая пиала на розовом фоне" width="510" height="510" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__kind">Для стола</p>
+              <h3 class="product-card__title">Пиала «Заря»</h3>
+              <p class="product-card__description">Глубокая пиала с терракотовой глазурью. 450 мл.</p>
+              <div class="product-card__bottom">
+                <span class="product-card__price">1 790 ₽</span>
+                <a class="text-link" href="product.html#zarya">Подробнее<span class="visually-hidden"> о товаре Пиала «Заря»</span> <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="table">
+            <div class="product-card__media">
+              <img src="images/shalfei.webp" srcset="images/shalfei-280.webp 280w, images/shalfei-400.webp 400w, images/shalfei.webp 510w" sizes="(min-width: 68rem) 340px, (min-width: 38rem) 46vw, 92vw" alt="Круглая серо-зелёная тарелка с матовым покрытием" width="510" height="510" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__kind">Для стола</p>
+              <h3 class="product-card__title">Тарелка «Шалфей»</h3>
+              <p class="product-card__description">Матовая тарелка с высоким бортиком. 21 см.</p>
+              <div class="product-card__bottom">
+                <span class="product-card__price">1 690 ₽</span>
+                <a class="text-link" href="product.html#shalfei">Подробнее<span class="visually-hidden"> о товаре Тарелка «Шалфей»</span> <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <section class="values section" id="advantages" aria-labelledby="advantages-title">
+      <div class="shell">
+        <div class="section__heading">
+          <h2 id="advantages-title">О керамике «Слой»</h2>
+          <a href="care.html" class="text-link">Советы по уходу <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="values__grid">
+          <article class="values__item">
+            <h3>Небольшие серии</h3>
+            <p>Форма и рисунок глазури немного различаются у каждого изделия.</p>
+          </article>
+          <article class="values__item">
+            <h3>Прочные материалы</h3>
+            <p>Используем каменную массу. Характеристики и размеры есть в карточках.</p>
+          </article>
+          <article class="values__item">
+            <h3>Бережная упаковка</h3>
+            <p>Каждый предмет упаковывается отдельно, чтобы изделия не касались друг друга.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <details class="section shell practice-check">
+      <summary>Проверка данных каталога</summary>
+      <p id="practice-check"></p>
+    </details>
+  </main>
+  <footer class="site-footer" id="contacts">
+    <div class="site-footer__inner shell">
+      <div>
+        <a class="wordmark wordmark--footer" href="index.html" aria-label="Слой, главная">слой<span>.</span></a>
+        <p class="site-footer__note">Учебный каталог керамики</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Ссылки в подвале">
+        <a href="index.html#popular">Популярное</a>
+        <a href="index.html#advantages">О керамике</a>
+        <a href="care.html">Как ухаживать</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </footer>
+  <a class="back-top" href="#top" aria-label="Наверх" title="Наверх">↑</a>
+</body>
+</html>
