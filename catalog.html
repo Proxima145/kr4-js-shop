@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог Слоя: шесть изделий из каменной керамики, от кружек и тарелок до ваз и кувшинов.">
+  <title>Каталог керамики — Слой</title>
+  <link rel="icon" href="images/oves.webp" type="image/webp">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="site-header__inner shell">
+      <a class="wordmark" href="index.html" aria-label="Слой, главная">слой<span>.</span></a>
+      <button class="button button--outline site-header__menu" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Меню</button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link site-nav__link--active" aria-current="page" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="care.html">Уход</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="header-cart" href="cart.html">Корзина <span class="header-cart__badge" data-cart-count>0</span></a>
+      <a class="button button--outline site-header__order" href="order.html">Оставить заявку</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="section shell catalog" aria-labelledby="catalog-title">
+      <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li aria-current="page">Каталог</li>
+        </ol>
+      </nav>
+      <div class="page-heading">
+        <h1 id="catalog-title">Каталог</h1>
+        <p>Кружки для утра, посуда для стола и керамика для дома.</p>
+      </div>
+      <div class="catalog__layout" data-catalog>
+        <aside class="catalog-filter" aria-label="Подбор изделий">
+          <div class="catalog-controls">
+            <label for="catalog-search">Поиск по названию
+              <input id="catalog-search" type="search" placeholder="Например, овёс" maxlength="80">
+            </label>
+            <label for="catalog-category">Категория
+              <select id="catalog-category">
+                <option value="all">Все изделия</option>
+                <option value="drinks">Кружки и чашки</option>
+                <option value="table">Для стола</option>
+                <option value="decor">Вазы и кувшины</option>
+                <option value="sets">Наборы</option>
+              </select>
+            </label>
+            <label for="catalog-sort">Сортировка
+              <select id="catalog-sort">
+                <option value="">По умолчанию</option>
+                <option value="asc">Сначала дешевле</option>
+                <option value="desc">Сначала дороже</option>
+                <option value="title">По названию</option>
+              </select>
+            </label>
+            <label class="order-form__consent">
+              <input type="checkbox" id="catalog-available"> Только в наличии
+            </label>
+          </div>
+        </aside>
+        <section aria-labelledby="items-title">
+          <h2 class="visually-hidden" id="items-title">Изделия</h2>
+          <div class="catalog-info">
+            <p id="product-count" role="status"></p>
+            <p id="catalog-cart-message" role="status"></p>
+          </div>
+          <div class="product-grid" id="product-grid"></div>
+          <div class="catalog-empty" id="catalog-empty" hidden>
+            <h3>Таких изделий нет</h3>
+            <p>Попробуй другое название или посмотри весь каталог.</p>
+            <button type="button" class="button button--outline" id="catalog-reset">Сбросить фильтры</button>
+          </div>
+          <noscript><p>Для поиска и просмотра каталога нужен JavaScript.</p></noscript>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" id="contacts">
+    <div class="site-footer__inner shell">
+      <div>
+        <a class="wordmark wordmark--footer" href="index.html" aria-label="Слой, главная">слой<span>.</span></a>
+        <p class="site-footer__note">Учебный каталог керамики</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Ссылки в подвале">
+        <a href="index.html#popular">Популярное</a>
+        <a href="index.html#advantages">О керамике</a>
+        <a href="care.html">Как ухаживать</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </footer>
+  <a class="back-top" href="#top" aria-label="Наверх" title="Наверх">↑</a>
+</body>
+</html>

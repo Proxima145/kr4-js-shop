@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Советы по уходу за изделиями Слоя: как мыть керамику, хранить посуду и чистить вазы.">
+  <title>Уход за керамикой — Слой</title>
+  <link rel="icon" href="images/oves.webp" type="image/webp">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="site-header__inner shell">
+      <a class="wordmark" href="index.html" aria-label="Слой, главная">слой<span>.</span></a>
+      <button class="button button--outline site-header__menu" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Меню</button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link site-nav__link--active" aria-current="page" href="care.html">Уход</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="header-cart" href="cart.html">Корзина <span class="header-cart__badge" data-cart-count>0</span></a>
+      <a class="button button--outline site-header__order" href="order.html">Оставить заявку</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="section shell" aria-labelledby="care-title">
+      <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li aria-current="page">Уход</li>
+        </ol>
+      </nav>
+      <div class="page-heading">
+        <h1 id="care-title">Уход за керамикой</h1>
+        <p>Несколько привычек, с которыми керамика дольше сохраняет вид.</p>
+      </div>
+      <div class="care-layout">
+        <div class="care-layout__text">
+          <section aria-labelledby="daily-care-title">
+            <h2 id="daily-care-title">Каждый день</h2>
+            <ul class="care-list">
+              <li>Мой изделия мягкой губкой и тёплой водой.</li>
+              <li>Давай посуде остыть перед мытьём, особенно после горячих напитков.</li>
+              <li>Ставь тарелки стопкой только после того, как они высохнут.</li>
+            </ul>
+          </section>
+          <section class="faq" aria-labelledby="faq-title">
+            <h2 id="faq-title">Частые вопросы</h2>
+            <details>
+              <summary>Чем отмыть следы чая?</summary>
+              <p>Оставь кружку на несколько минут в тёплой воде со средством для посуды, затем пройдись мягкой губкой.</p>
+            </details>
+            <details>
+              <summary>Как вымыть вазу с узким горлышком?</summary>
+              <p>Используй мягкий ёршик для бутылок. После мытья поставь вазу горлышком вниз, чтобы вода стекла.</p>
+            </details>
+          </section>
+        </div>
+        <img class="care-layout__photo" src="images/mel.webp" alt="Молочная ваза с узким горлышком" width="510" height="510">
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" id="contacts">
+    <div class="site-footer__inner shell">
+      <div>
+        <a class="wordmark wordmark--footer" href="index.html" aria-label="Слой, главная">слой<span>.</span></a>
+        <p class="site-footer__note">Учебный каталог керамики</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Ссылки в подвале">
+        <a href="index.html#popular">Популярное</a>
+        <a href="index.html#advantages">О керамике</a>
+        <a href="care.html">Как ухаживать</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

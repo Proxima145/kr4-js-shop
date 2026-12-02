@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Контакты учебной мастерской Слой, часы работы и форма обратной связи.">
+  <title>Контакты — Слой</title>
+  <link rel="icon" href="images/oves.webp" type="image/webp">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="site-header__inner shell">
+      <a class="wordmark" href="index.html" aria-label="Слой, главная">слой<span>.</span></a>
+      <button class="button button--outline site-header__menu" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Меню</button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="care.html">Уход</a></li>
+          <li><a class="site-nav__link site-nav__link--active" aria-current="page" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="header-cart" href="cart.html">Корзина <span class="header-cart__badge" data-cart-count>0</span></a>
+      <a class="button button--outline site-header__order" href="order.html">Оставить заявку</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="section shell" aria-labelledby="contacts-title">
+      <nav class="breadcrumbs" aria-label="Навигационная цепочка">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li aria-current="page">Контакты</li>
+        </ol>
+      </nav>
+      <div class="page-heading">
+        <h1 id="contacts-title">Контакты</h1>
+        <p>Вопросы об изделиях, упаковке и доставке.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-panel">
+          <h2>Мастерская «Слой»</h2>
+          <dl class="contact-panel__list">
+            <div><dt>Город</dt><dd>Москва</dd></div>
+            <div><dt>Часы работы</dt><dd>Пн–пт, 10:00–18:00</dd></div>
+            <div><dt>Почта учебного проекта</dt><dd>hello@sloy.example</dd></div>
+          </dl>
+          <a class="button button--primary" href="order.html">К форме заявки <span aria-hidden="true">↗</span></a>
+        </div>
+        <img class="contact-layout__photo" src="images/para.webp" alt="Две керамические чашки на бежевом фоне" width="510" height="510">
+      </div>
+      <section class="contact-feedback" aria-labelledby="feedback-title">
+        <h2 id="feedback-title">Написать в мастерскую</h2>
+        <dialog open class="order-dialog" aria-labelledby="feedback-title">
+          <form class="order-form" method="dialog" aria-label="Обратная связь">
+            <div class="order-form__field">
+              <label for="feedback-name">Имя *</label>
+              <input id="feedback-name" name="name" autocomplete="given-name" maxlength="80" required>
+            </div>
+            <div class="order-form__field">
+              <label for="feedback-email">Электронная почта *</label>
+              <input id="feedback-email" name="email" type="email" autocomplete="email" maxlength="120" required>
+            </div>
+            <div class="order-form__field order-form__field--wide">
+              <label for="feedback-message">Сообщение *</label>
+              <textarea id="feedback-message" name="message" rows="4" maxlength="500" required></textarea>
+            </div>
+            <div class="order-form__actions">
+              <button class="button button--primary" type="submit">Проверить сообщение</button>
+            </div>
+          </form>
+        </dialog>
+        <div class="order-complete" tabindex="-1">
+          <p>Поля заполнены. Это учебная форма, сообщение осталось в браузере.</p>
+          <a class="button button--outline" href="contacts.html#feedback-title">Написать ещё</a>
+        </div>
+      </section>
+    </section>
+  </main>
+  <footer class="site-footer" id="contacts">
+    <div class="site-footer__inner shell">
+      <div>
+        <a class="wordmark wordmark--footer" href="index.html" aria-label="Слой, главная">слой<span>.</span></a>
+        <p class="site-footer__note">Учебный каталог керамики</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Ссылки в подвале">
+        <a href="index.html#popular">Популярное</a>
+        <a href="index.html#advantages">О керамике</a>
+        <a href="care.html">Как ухаживать</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
